@@ -1,0 +1,9 @@
+.wrangler/
+node_modules/
+.env*
+.dev.vars*
+AGENTS.md
+HANDOFF.md
+PROJECT_NOTES.md
+PRD*
+*.log
